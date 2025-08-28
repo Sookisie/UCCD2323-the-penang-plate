@@ -130,16 +130,5 @@
       "openingHours": "6:00 AM - 12:00 PM",
       "priceRange": "RM 2-5"
     }
-  ],
-  "categories": [
-    { "id": 1, "name": "Street Food", "count": 2 },
-    { "id": 2, "name": "Dessert", "count": 1 },
-    { "id": 3, "name": "Bakery", "count": 1 },
-    { "id": 4, "name": "Indian", "count": 1 },
-    { "id": 5, "name": "Noodles", "count": 1 },
-    { "id": 6, "name": "Soup", "count": 1 },
-    { "id": 7, "name": "Curry", "count": 1 },
-    { "id": 8, "name": "Laksa", "count": 1 },
-    { "id": 9, "name": "Indian Bread", "count": 1 }
   ]
 }
